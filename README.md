@@ -58,5 +58,5 @@ git clone https://github.com/your-username/landing-page-hero-layout-html-css.git
 ```
 ## 🔗 Links
 
-- 🌐 Live Site: https://regiss304.github.io/landing-page-hero-layout-html-css/
-- 💻 Repository: https://github.com/Regiss304/landing-page-hero-layout-html-css/
+- 🌐 Live Site: https://gabriel-r-silvaa.github.io/landing-page-hero-layout-html-css/
+- 💻 Repository: https://github.com/gabriel-r-silvaa/landing-page-hero-layout-html-css/
